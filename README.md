@@ -6,4 +6,4 @@ TacWeave gives vision-language-action policies a memory of earlier fingertip con
 
 With π₀.₅ as the backbone, TacWeave achieves **82.13% mean success across eight UniVTAC simulation tasks** and **70.00% across six real-robot tasks**.
 
-[Project webpage, demonstrations, and paper](https://tacweave-research-20261124.giving-basil-0154.chatgpt.site)
+[Project webpage and robot demonstrations](https://tacweave-research-20261124.giving-basil-0154.chatgpt.site)
